@@ -1,0 +1,85 @@
+.search-bar-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.search-input-wrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-white);
+  border-radius: 8px;
+  padding: 0 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.search-icon {
+  margin-right: 8px;
+  color: var(--color-medium-gray);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px 0;
+  font-size: 14px;
+  line-height: 16px;
+  background: transparent;
+  color: var(--color-dark-gray);
+}
+
+.search-input::placeholder {
+  color: var(--color-medium-gray);
+}
+
+.search-clear {
+  background: none;
+  border: none;
+  color: var(--color-medium-gray);
+  cursor: pointer;
+  padding: 4px;
+  font-size: 16px;
+  line-height: 1;
+  margin-left: 8px;
+}
+
+.search-clear:hover {
+  color: var(--color-dark-gray);
+}
+
+.sort-button {
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.sort-button:hover {
+  opacity: 0.9;
+}
+
+.sort-button.active {
+  opacity: 1;
+}
+
+@media (max-width: 480px) {
+  .search-bar-container {
+    gap: 8px;
+  }
+
+  .sort-button {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+}
